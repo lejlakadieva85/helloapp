@@ -6,11 +6,12 @@ namespace HelloApp
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("hello");
+            Console.WriteLine("hello everyone");
         }
-        static void greetWhite()
+        static void greenWhite()
         {
             Console.WriteLine("hello white");
         }
+
     }
 }
